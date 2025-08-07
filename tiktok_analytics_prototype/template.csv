@@ -1,0 +1,3 @@
+post_id,post_date,caption,duration_seconds,views,likes,comments,shares,saves,avg_watch_time_seconds,reach,hashtags,sound_name,thumbnail_type,format,followers_at_post
+sample1,2025-08-01 18:00,Example caption,15,12000,900,120,45,10,9,15000,#android,#rage,sample_sound,text_overlay,vlog,7000
+sample2,2025-08-03 20:00,Another caption,20,5000,300,40,10,5,8,6000,#mobilegamers,sample_sound2,face,memes,7005

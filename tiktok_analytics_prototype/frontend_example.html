@@ -1,0 +1,21 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>TikTok OCR Upload</title></head>
+<body>
+<h2>Upload a TikTok analytics screenshot</h2>
+<form id="uploadForm" enctype="multipart/form-data">
+  <input type="file" name="image" accept="image/*" />
+  <button type="button" onclick="upload()">Upload</button>
+</form>
+<pre id="result"></pre>
+<script>
+async function upload(){
+  const form = document.getElementById('uploadForm');
+  const fd = new FormData(form);
+  const res = await fetch('/upload', {method:'POST', body:fd});
+  const data = await res.json();
+  document.getElementById('result').textContent = JSON.stringify(data, null, 2);
+}
+</script>
+</body>
+</html>
